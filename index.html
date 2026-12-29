@@ -3653,21 +3653,21 @@ Content-Disposition: attachment; filename="Åsa.txt"
 			<tr>
                 <td>Macedonian</td>
                 <td>Можам да јадам стакло, а не ме штета.</td>
-                <td>2</td>
+                <td>1.76</td>
                 <td>37</td>
                 <td>65</td>
 			</tr>
 			<tr>
                 <td>Marathi</td>
                 <td>मी काच खाऊ शकतो, मला ते दुखत नाही.</td>
-                <td>3</td>
+                <td>2.47</td>
                 <td>34</td>
                 <td>84</td>
 			</tr>
 			<tr>
                 <td>Emoji</td>
                 <td>👁🥫🍽️🥛, it does ❌️🤕👤⬅️.</td>
-                <td>4</td>
+                <td>2.27</td>
                 <td>22</td>
                 <td>50</td>
 			</tr>
@@ -3712,7 +3712,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
             <tr>
                 <td>Emoji</td>
                 <td>👁🥫🍽️</td>
-                <td style="text-align:center">3</td>
+                <td style="text-align:center">4</td>
                 <td style="text-align:center">3</td>
             </tr>
             <tr>
@@ -3732,7 +3732,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
         </aside>
         <aside class="example" id="family-example" title="Emoji sequences as an example of grapheme clusters">
         
-        <p>Another example of the complex relationship between [=visual text units=] and [=code points=] are certain emoji. The emoji character for "family" has a code point in Unicode: <span class="codepoint" translate="no"><bdi lang="en">&#x1F46A;</bdi><code class="uname">U+1F46A FAMILY</code></span>. It can also be formed by using using a sequence of [=code points=]: <code class="uname">U+1F468 U+200D U+1F469 U+200D U+1F466</code>.</p>
+        <p>Another example of the complex relationship between [=visual text units=] and [=code points=] are certain emoji. The emoji character for "family" has a code point in Unicode: <span class="codepoint" translate="no"><bdi lang="en">&#x1F46A;</bdi><code class="uname">U+1F46A FAMILY</code></span>. It can also be formed by using a sequence of [=code points=]: <code class="uname">U+1F468 U+200D U+1F469 U+200D U+1F466</code>.</p>
     
         <p>The character <span class="codepoint" translate="no"><img alt="ZWJ" src="./images/200D.png"><span class="uname" translate="no">U+200D ZERO WIDTH JOINER</span></span> is used to "join" separate emoji characters together (it also has a role in joining characters in various writing systems of the world). This compositional mechanism can be used to create other family variations. For example, the sequence <span class="codepoint" translate="no"><bdi translate="no">&#x1f468;&#x200d;&#x1f469;&#x200d;&#x1f467;&#x200d;&#x1f466;</bdi><code class="uname" translate="no">U+1F468 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466</code></span> results in a composed emoji character for a "family: man, woman, girl, boy" on systems that support this kind of composition. That long character sequence still represents just a single [=visual text unit=]. Other characters, such as skin tone modifiers, can further extend the [=grapheme cluster=]. Here are just a few of the possible emoji sequences possible for representing a family:</p>
 
@@ -3747,7 +3747,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
                 <td><code class="uname">U+1F46A FAMILY</code></td>
             </tr>
             <tr>
-                <td><img src="./images/emoji-image-2.png" class="emoji-image" alt=">&#x1F468;&#x200d;&#x1f469;&#x200d;&#x1f466;"></td>
+                <td><img src="./images/emoji-image-2.png" class="emoji-image" alt="&#x1F468;&#x200d;&#x1f469;&#x200d;&#x1f466;"></td>
                 <td><code class="uname">U+1F468 U+200D U+1F469 U+200D U+1F466</code></td>
             </tr>
              <tr>
@@ -3764,14 +3764,14 @@ Content-Disposition: attachment; filename="Åsa.txt"
         
         <table class="cpExample" style="width:95%">
            <tr>
-               <td style="text-align:center;width:15%"><img src="./images/emoji-image-2.png" class="emoji-image" alt=">&#x1F468;&#x200d;&#x1f469;&#x200d;&#x1f466;"></td>
+               <td style="text-align:center;width:15%"><img src="./images/emoji-image-2.png" class="emoji-image" alt="&#x1F468;&#x200d;&#x1f469;&#x200d;&#x1f466;"></td>
                <td><code class="uname">U+1F468 U+200D U+1F469 U+200D U+1F466</code></td>
            </tr>
         </table>
         
         <p>A limit of 15 bytes (UTF-8 [=code units=]) would truncate this sequence in the middle of the child family member: </p>
         
-        <p class="bigtext">👨‍👩‍�‍</p>
+        <p class="bigtext">👨‍👩‍�</p>
         
         <p>If the truncation were done on the [=grapheme cluster=] boundary instead, the entire family would be removed.</p>
     </aside>
@@ -3914,7 +3914,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
     <p>Sorting by [=code point=] makes sense when strings are stored and processed as a sequence of code points, such as in a <a href="https://webidl.spec.whatwg.org/#idl-USVString">USVString</a>. Sorting by [=code unit=] makes sense when strings are stored and processed using the underlying encoding, such as in a <a href="https://webidl.spec.whatwg.org/#idl-DOMString">DOMString</a>.</p>
     
     <aside class="example" title="Code point vs. code unit ordering">
-		<p>Consider two strings, one containing <span class="codepoint" translate="no"><bdi lang="ja">&#x1f63a;</bdi><code class="uname">U+1F63A SMILING CAT FACE WITH OPEN MOUTH</code></span> and the other containing <span class="codepoint" translate="no"><bdi lang="ja">&#xff5e;</bdi><code class="uname">U+FF5E FULL WIDTH TILDE</code></span>.</p>
+		<p>Consider two strings, one containing <span class="codepoint" translate="no"><bdi lang="ja">&#x1f63a;</bdi><code class="uname">U+1F63A SMILING CAT FACE WITH OPEN MOUTH</code></span> and the other containing <span class="codepoint" translate="no"><bdi lang="ja">&#xff5e;</bdi><code class="uname">U+FF5E FULLWIDTH TILDE</code></span>.</p>
 		
 		<p>In ascending <em>code point order</em>, the strings sort like:</p>
 <pre>
@@ -3973,7 +3973,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
 	</details>
 	</div>
 	
-	<p>Languages and cultures vary in how they sort text or use their alphabet or writing system to organize textual data. For example, German language speakers treat the letter <span class="codepoint" translate="no"><bdi lang="de">&#xFC;</bdi><code class="uname">U+00FC LATIN SMALL LETTER U WITH DIAERISIS</code></span> as sorting similar to the letter <strong>u</strong> (there are actually <em>two</em> German sorting sequences, which are slightly different in the exact handling of this letter), while Danish language speakers treat the same letter as separate in the alphabet and sort it after the letter "y".</p>
+	<p>Languages and cultures vary in how they sort text or use their alphabet or writing system to organize textual data. For example, German language speakers treat the letter <span class="codepoint" translate="no"><bdi lang="de">&#xFC;</bdi><code class="uname">U+00FC LATIN SMALL LETTER U WITH DIAERESIS</code></span> as sorting similar to the letter <strong>u</strong> (there are actually <em>two</em> German sorting sequences, which are slightly different in the exact handling of this letter), while Danish language speakers treat the same letter as separate in the alphabet and sort it after the letter "y".</p>
 	
 	<p>Determining which locale to use for a sorted list can depend on a number of factors. For example, an application might sort a list of values according to the localization of the page in which the data appears. In other cases it might make more sense to sort according to the runtime locale of the user-agent or according to some parameter passed in an API. The important thing to recognize is that this order might be different for different users or on different systems.</p>
 		
@@ -4455,7 +4455,7 @@ transactionResult: [ SUCCESS, NOT_AUTHORIZED, INTERNAL_ERROR, UNKNOWN_ERROR ]
 <aside class="links" id="links_vertical">
 <p class="links_title">Useful background and overviews for this section</p>
 <ul>
-<li class="w3"><p class="link"><a href="https://www.w3.org/TR/typography/#vertical_text">Vertical text</a>, in the Language enablement index.</p></li>
+<li class="w3"><p class="link"><a href="https://www.w3.org/TR/typography/#writing_mode">Writing mode</a>, in the Language enablement index.</p></li>
 </ul>
 </aside>
 
