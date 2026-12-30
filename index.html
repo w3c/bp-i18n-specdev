@@ -674,7 +674,7 @@
 
 <p>[[BCP47]] is composed of two RFCs.</p>
 
-<p>The first, [[RFC5646]], defines the grammar, processing, and formation of [=language tags=] as well as the contents and maintenace of the [=IANA Language Subtag Registry=], which lists the valid subtags.</p>
+<p>The first, [[RFC5646]], defines the grammar, processing, and formation of [=language tags=] as well as the contents and maintenance of the [=IANA Language Subtag Registry=], which lists the valid subtags.</p>
 
 <p>The second, [[RFC4647]], defines [=language ranges=], [=language priority lists=], and several common matching schemes that applications can use (or specifications specify) when selecting or filtering using language tags.</p>
 
@@ -793,7 +793,7 @@
 <p><dfn class="lint-ignore">Extended filtering</dfn> uses a [=language priority list=] consisting of [=extended language ranges=] to filter lists of language tags or language tagged content. An [=extended language range=] can contain a wildcard <code>*</code> subtag in place of one or more of its subtags. (Wildcards outside the first "primary language subtag" position are ignored). Unlike [=basic filtering=], extended filtering is used to select specific subtags inside of a language tag. Use extended filtering to filter out [=language tags=] that do not match the specific list of subtags within the specified [=language ranges=].</p>
 
 <aside class="example">
-    <p>[=Extended filtering=] exists to allow applications to select or match content based on specific subtags <em>within</em> a langauge tag. This is often needed when trying to match a specific script (<code>*-Latn</code>, <code>*-Hant</code>) or a specific region (<code>*-DE</code>, <code>*-US</code>), regardless of what language is being used.</p>
+    <p>[=Extended filtering=] exists to allow applications to select or match content based on specific subtags <em>within</em> a language tag. This is often needed when trying to match a specific script (<code>*-Latn</code>, <code>*-Hant</code>) or a specific region (<code>*-DE</code>, <code>*-US</code>), regardless of what language is being used.</p>
     
     <p>For example, you might use [=extended filtering=] when an operation, such as assigning a font, depends mostly on the script but there can be many different languages. Or you might use this scheme when a specific region (such as a country) is the distinguishing factor.</p>
     
@@ -1058,7 +1058,7 @@
 <span style="color:red">Brand A123B</span> <span style="color: var(--spillover-example-resolution)">(1920 x 1080)</span> <span style="color:green">36"</span> <span style="color:var(--spillover-example-monitor)">monitor</span>, <span style="color:orange">75 Hz</span>, <span style="color:brown">4ms</span>
 </code></p>
 
-<p>If the same implementation assembling this string were on a system running in a locale that uses a right-to-left language (such as the Arabic examples shown below), the results of the same concatentation might look something like this:</p>
+<p>If the same implementation assembling this string were on a system running in a locale that uses a right-to-left language (such as the Arabic examples shown below), the results of the same concatenation might look something like this:</p>
 
 <p class="spilloverExample" dir="rtl"><code>
 <span style="color:red">&#x0645;&#x0627;&#x0631;&#x0643;&#x0629; A123B</span> <span style="color: var(--spillover-example-resolution)">(1920 x 1080)</span> <span style="color:green">36"</span> <span style="color:var(--spillover-example-monitor)">&#x0634;&#x0627;&#x0634;&#x0629; &#x0627;&#x0644;&#x0643;&#x0645;&#x0628;&#x064A;&#x0648;&#x062A;&#x0631;</span>&#x60c; <span style="color:orange">75 Hz</span>&#x60c; <span style="color:brown">4 &#x0645;&#x0644;&#x0644;&#x064A; &#x062B;&#x0627;&#x0646;&#x064A;&#x0629;</span></code></p>
@@ -2229,7 +2229,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
     <p>UTF-8 is the best choice for nearly all applications.</p>
     
     <aside class="note">
-        <p>Web APIs and text processing are usually specified using strings rather than trying to grappple with the raw byte sequences in a specific [=character encoding form=]. As noted in [[[#char_string]]], these strings are typically represented using UTF-16 [=code units=] ({{DOMString}}) or, less commonly, as Unicode [=code points=] ({{USVString}}). UTF-16 is a comparatively poor choice for serialization. Since the implicit conversion between UTF-8 and the various string representations is mostly invisible to users, UTF-8 is therefore the preferred [=character encoding=] for storage and transmission.</p>
+        <p>Web APIs and text processing are usually specified using strings rather than trying to grapple with the raw byte sequences in a specific [=character encoding form=]. As noted in [[[#char_string]]], these strings are typically represented using UTF-16 [=code units=] ({{DOMString}}) or, less commonly, as Unicode [=code points=] ({{USVString}}). UTF-16 is a comparatively poor choice for serialization. Since the implicit conversion between UTF-8 and the various string representations is mostly invisible to users, UTF-8 is therefore the preferred [=character encoding=] for storage and transmission.</p>
     </aside>
 
     <div class="req" id="char-only-utf8">
@@ -3146,7 +3146,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
         <ol type="a">
           <li>Ensure the strings to be compared consist of a sequence of Unicode code points.</li>
           <li>Expand all character escapes and includes.</li>
-          <li>If defined, perform any case-folding and Unicode normalization steps (mulitple passes may be needed).</li>
+          <li>If defined, perform any case-folding and Unicode normalization steps (multiple passes may be needed).</li>
           <li>Perform any additional matching tailoring specific to the specification.</li>
           <li>Compare the resulting sequences of code points for identity.</li>
         </ol>
@@ -4369,7 +4369,7 @@ transactionResult: [ SUCCESS, NOT_AUTHORIZED, INTERNAL_ERROR, UNKNOWN_ERROR ]
    
    <p>Fields that contain human-readable strings, particularly those of a descriptive nature, must be assumed to be natural language strings. This is true even if the user viewing the string is expected to be a software developer. It must be possible to determine the language tag and string direction for each such field in a document or data structure.</p>
    
-   <p>Common names for fields of this type include <code>name</code>, <code>description</code>, <code>title</code>, <code>message</code>, or occassionally <code>value</code>. One test for this is if, as a specification author or user, you are uncomfortable making the content of the field <kbd>SNAKE_CASE_SHOUTED</kbd>, the field might be better considered as natural language text.</p>
+   <p>Common names for fields of this type include <code>name</code>, <code>description</code>, <code>title</code>, <code>message</code>, or occasionally <code>value</code>. One test for this is if, as a specification author or user, you are uncomfortable making the content of the field <kbd>SNAKE_CASE_SHOUTED</kbd>, the field might be better considered as natural language text.</p>
    
    <div class="req" id="application_internal_localizable">
    <p class="advisement">Fields intended for consumption by humans should be localizable.</p>
@@ -6434,7 +6434,7 @@ transactionResult: [ SUCCESS, NOT_AUTHORIZED, INTERNAL_ERROR, UNKNOWN_ERROR ]
 </details>
 </div> 
 
-<p>The <code translate="no">translate</code> attribute, originally defined in [[[ITS]]] [[ITS]] and later added to [[HTML]], signals either non-linguistic content such as data values or reserved keywords. Such keywords might be part of your specification's [=syntactic content=] or might be content (such as reserved keywords) you are quoting from some other specificiation. Using <code translate="no">translate="no"</code> signals to the translator (including machine translations) that the text is not to be modified during the translation process.</p>
+<p>The <code translate="no">translate</code> attribute, originally defined in [[[ITS]]] [[ITS]] and later added to [[HTML]], signals either non-linguistic content such as data values or reserved keywords. Such keywords might be part of your specification's [=syntactic content=] or might be content (such as reserved keywords) you are quoting from some other specification. Using <code translate="no">translate="no"</code> signals to the translator (including machine translations) that the text is not to be modified during the translation process.</p>
 
 
 <aside class="example" title="Use of translate attribute">
