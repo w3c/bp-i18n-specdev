@@ -3077,7 +3077,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
 	<p>Character Model for the World Wide Web: Fundamentals, <a href="https://www.w3.org/TR/charmod/">String indexing</a>, <a href="https://www.w3.org/TR/charmod/#C052">C052</a></p>
 	</details>
 	</div>
-	<p>A counter-example is the use of UTF-16 in <a href="https://www.w3.org/TR/REC-DOM-Level-1/">DOM Level 1</a>. The use of UTF-16 code points is discouraged because it leaves open the possibility of an index occuring between two surrogate characters, which would cause significant problems (see [[[#char_truncation]]]).</p>
+	<p>A counter-example is the use of UTF-16 in <a href="https://www.w3.org/TR/REC-DOM-Level-1/">DOM Level 1</a>. The use of UTF-16 code points is discouraged because it leaves open the possibility of an index occurring between two surrogate characters, which would cause significant problems (see [[[#char_truncation]]]).</p>
 
 
 	<div class="req" id="char_index_substrings">
@@ -3308,7 +3308,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
        </div>
     </div>
     
-    <p>Specifications that choose to require require normalization as part of string matching should include the following warning:</p>
+    <p>Specifications that choose to require normalization as part of string matching should include the following warning:</p>
     
     <div class="example" id="n11n_warning_figure">
      <p>Example warning. Necessarily this version is non-specific about what constitutes "values": specifications may wish to be more specific.</p>
@@ -3419,7 +3419,7 @@ Content-Disposition: attachment; filename="Åsa.txt"
 	   <p class="advisement">Specifications that limit the length of a string MUST specify whether the limit is counted in Unicode [=code points=], or is counted in [=code units=] (such as bytes) of a given [=character encoding=].</p>
 	</div>
     
-    <p>When truncating strings, it's necessary to decide what units to use when counting the size of the string. In some cases this is beyond the control of the specification, since the truncation is occuring for some preordained reason. However, when the choice is available, some general guidelines can be applied.</p>
+    <p>When truncating strings, it's necessary to decide what units to use when counting the size of the string. In some cases this is beyond the control of the specification, since the truncation is occurring for some preordained reason. However, when the choice is available, some general guidelines can be applied.</p>
     
     <div class="req" id="char-trunc-avoid-visual-units">
         <p class="advisement">Avoid specifying the truncation of a stored string using some number of [=visual text units=] (such as [=grapheme clusters=]).</p>
@@ -4264,7 +4264,7 @@ p.私のクラス名 {
 	</details>
 	</div>
 	
-	<p>Handling of combining marks and certain other characters (such as joiners or bidi formating characters) can present issues when parsing a given document format: special focus needs to be paid to how each identifier can be "tokenized" (separated from the surrounding text). One means of doing this is to restrict the range of characters allowed to <em>start</em> an identifier to ensure that normal text processing doesn't interfere with matching the identifier later.</p>
+	<p>Handling of combining marks and certain other characters (such as joiners or bidi formatting characters) can present issues when parsing a given document format: special focus needs to be paid to how each identifier can be "tokenized" (separated from the surrounding text). One means of doing this is to restrict the range of characters allowed to <em>start</em> an identifier to ensure that normal text processing doesn't interfere with matching the identifier later.</p>
 	
 	<p><a href="https://unicode.org/reports/tr31/"><cite>Unicode Identifier and Pattern Syntax</cite></a> [[UAX31]] provides one model, used notably in programming languages such as Java or <a href="http://es5.github.io/x7.html#x7.6">JavaScript</a>. HTML and CSS also provide <a href="https://html.spec.whatwg.org/multipage/custom-elements.html#valid-custom-element-name">character range definitions</a> for custom identifiers, such as this <a href="https://www.w3.org/TR/xml/#sec-notation">EBNF</a> [[XML]] production:</p>
 	
